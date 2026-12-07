@@ -65,6 +65,7 @@ Full changelog: **[yts-hub.com release notes](https://yts-hub.com/release-notes.
 
 |  | |
 |---|---|
+| 🔌 **Every client in one window** | SSH, Telnet, Serial, SFTP, FTP, SCP, RDP, web, PowerShell, CMD, Linux Shell and AWS CLI — started from the same favourites, with the same logging and shortcuts. SSH, SFTP and SCP through up to 4 jump hosts. |
 | 🤖 **An AI that speaks CLI** | Reads your live terminal, understands the device you're on, and acts only with your permission. Cloud or 100% local. |
 | 🧠 **Network Intelligence** | From alarm flood to root cause: related alarms from several devices become one incident, with the likely cause and the commands to confirm it. |
 | 📝 **Files: edit, compare, run** | Edit local and remote files in editor tabs and save them straight back, compare a config against the golden copy or a terminal's output, run a script with F5. |
