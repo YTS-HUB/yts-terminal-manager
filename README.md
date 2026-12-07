@@ -6,8 +6,9 @@
 
 **SSH · Telnet · Serial · SFTP · FTP · SCP · RDP · PowerShell · CMD**
 
-Every remote session in one streamlined Windows app — with a built-in AI assistant,
-a Python automation API, twelve embedded servers and Network Intelligence.
+Every remote session in one streamlined app for Windows and Linux (Beta) — with a built-in AI
+assistant, a file editor for local and remote files, a Python automation API, twelve embedded
+servers and Network Intelligence.
 Replaces PuTTY, WinSCP — and half your toolbox.
 
 <br>
@@ -15,8 +16,9 @@ Replaces PuTTY, WinSCP — and half your toolbox.
 [![Download](https://img.shields.io/badge/Download-yts--hub.com-6E5DF6?style=for-the-badge&logo=windowsterminal&logoColor=white)](https://yts-hub.com/terminal-manager/)
 [![Website](https://img.shields.io/badge/Website-yts--hub.com-40D9EE?style=for-the-badge&logoColor=white)](https://yts-hub.com/)
 
-![Version](https://img.shields.io/badge/version-2.10-6E5DF6?style=flat-square)
+![Version](https://img.shields.io/badge/version-2.11-6E5DF6?style=flat-square)
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20%2864--bit%29-0FB89B?style=flat-square)
+![Linux](https://img.shields.io/badge/Linux-Beta%20%C2%B7%20x86--64-0FB89B?style=flat-square)
 ![Install](https://img.shields.io/badge/install-no%20extra%20runtimes-F7AB00?style=flat-square)
 
 <br>
@@ -29,8 +31,8 @@ Replaces PuTTY, WinSCP — and half your toolbox.
 
 ## What it is
 
-**YTS Terminal Manager** is an all-in-one terminal management application for Windows, built for
-network engineers, system administrators, developers, IT and power users.
+**YTS Terminal Manager** is an all-in-one terminal management application for Windows, with a Linux
+edition in Beta, built for network engineers, system administrators, developers, IT and power users.
 
 Serial consoles, SSH and Telnet sessions, device web interfaces and file transfers (SFTP, FTP, SCP) 
 all open as tabs in one window. They share the same favourites, session logging and keyboard shortcuts. 
@@ -41,17 +43,21 @@ and they all powered with AI capabilities.
 > or from the product page, which also has release notes and system requirements:
 > **https://yts-hub.com/terminal-manager/**
 
-### New in 2.10
+### New in 2.11
 
-* **Network Intelligence** — collects events from every built-in server and from your sessions,
-  recognises 28 types of network failure, groups related alarms into incidents and names the likely
-  root cause.
-* **SNMP trap receiver** and **iperf3 throughput testing** — twelve embedded servers in all.
-* **SSH jump hosts** (up to 4) for SSH, SFTP and SCP, plus SSH certificates and the SSH agent.
-* **AI Plugins** — install skills, commands, MCP connectors and device knowledge in one step
-  (Claude Code plugin format).
+* **File editor** — open files on this PC or on SSH, SFTP, SCP and FTP connections in editor tabs
+  (the editor of Visual Studio Code), edit them and save them straight back. The earlier version is
+  kept on every save.
+* **Compare** — a file against its saved or an earlier version, another file, the clipboard or a
+  terminal's output; device configurations section by section.
+* **Run a file (F5)** — Python, PowerShell, shell scripts and more, with the programs already
+  installed, or on the server the file came from.
+* **The AI assistant works with your files** — ask about "this file"; it changes it only after you
+  approve the difference.
+* **Linux edition (Beta)** — x86-64 Linux with Wayland or X11, installs per user without root.
+* **IPv6 on more servers** — SFTP, FTP, TFTP, Syslog, TACACS+ and the Terminal Server.
 
-Full changelog: **[yts-hub.com release notes](https://yts-hub.com/release-notes.html#v2-10)**
+Full changelog: **[yts-hub.com release notes](https://yts-hub.com/release-notes.html#v2-11)**
 
 ---
 
@@ -61,12 +67,13 @@ Full changelog: **[yts-hub.com release notes](https://yts-hub.com/release-notes.
 |---|---|
 | 🤖 **An AI that speaks CLI** | Reads your live terminal, understands the device you're on, and acts only with your permission. Cloud or 100% local. |
 | 🧠 **Network Intelligence** | From alarm flood to root cause: related alarms from several devices become one incident, with the likely cause and the commands to confirm it. |
+| 📝 **Files: edit, compare, run** | Edit local and remote files in editor tabs and save them straight back, compare a config against the golden copy or a terminal's output, run a script with F5. |
 | 🪟 **Multi-screen** | Drag any tab out of the main window into a real standalone window — the session never drops. |
 | ▦ **Multi-view layout** | Single, horizontal, vertical and matrix. Switch any time; nothing disconnects. |
 | 🗄 **Twelve embedded servers** | SFTP, FTP, TFTP, TACACS+, SYSLOG, DHCP, DNS, NTP, MQTT, SNMP traps, iperf3 and a Terminal Server — no separate install. |
 | 🐍 **Python automation** | A real interpreter wired to your live sessions, with an editor, console and on-connect scripts. |
 | 🧰 **Diagnostics built in** | Throughput test (iperf3), port scanner, SNMP walk, ping latency graph, traceroute, Wake-on-LAN, subnet calculator. |
-| 🔒 **Safe by default** | SSH host keys pinned on first use; credentials encrypted at rest with Windows DPAPI. |
+| 🔒 **Safe by default** | SSH host keys pinned on first use; credentials encrypted at rest with Windows DPAPI (on Linux, your desktop keyring). |
 
 ---
 
@@ -81,6 +88,9 @@ Paste nothing. Switch nowhere.
 * **Explain** — highlight any wall of output and get a plain-English explanation in seconds.
 * **Generate & configure** — describe the change; it plans the commands, shows a preview, and a
   safety risk-gate asks before anything mutating runs.
+* **Works with your files** — ask about *"this file"* and it reads the file you have open, unsaved
+  edits and selection included. It changes the file only after you approve the difference, and
+  never saves it for you.
 * **Ask what happened** — it explains Network Intelligence incidents and, with your approval every
   time, runs read-only checks on the devices involved.
 * **Extend it** — MCP connectors, Skills and Plugins (bundles of skills, commands, connectors and
@@ -110,9 +120,9 @@ key — a free Gemini key works out of the box, and the assistant is entirely op
 | Group | Protocols | |
 |---|---|---|
 | **Remote shells** | `SSH` `Telnet` `Serial` | Routers, switches, firewalls and embedded gear — over the network, through up to 4 SSH jump hosts, or straight down an RS-232 / RS-485 console cable. |
-| **File transfer** | `SFTP` `FTP` `SCP` | Drag files onto a session to upload, or browse the remote tree in a sidecar panel that follows your shell's directory. SFTP and SCP work through jump hosts too. |
-| **Desktop & web** | `RDP` `Web` | Remote desktops and device management UIs open as ordinary tabs. |
-| **Local & cloud shells** | `PowerShell` `CMD` `AWS CLI` | Full ConPTY terminals that run modern TUIs properly. |
+| **File transfer & editing** | `SFTP` `FTP` `SCP` | Drag files onto a session to upload, or browse the remote tree in a sidecar panel that follows your shell's directory. Open any file in an editor tab, a log viewer that follows it as it grows, or a hex viewer. SFTP and SCP work through jump hosts too. |
+| **Desktop & web** | `RDP` `Web` | Device management UIs open as ordinary web tabs. Remote desktops start from the same favourites, in the Windows Remote Desktop client (FreeRDP on Linux). |
+| **Local & cloud shells** | `PowerShell` `CMD` `Linux Shell` `AWS CLI` | Full terminals that run modern TUIs properly — ConPTY on Windows; on Linux your own bash, zsh or fish. |
 
 **Quick-Connect** (`Ctrl+Shift+Q`) for one-line access, saved favourites for the fleet, or auto-start
 so critical sessions are open before you sit down. Sign in with a password, a private key, an
@@ -149,7 +159,8 @@ OpenSSH certificate or the SSH agent.
 | **Network services** | `DHCP · UDP 67` `DNS · 53` `NTP · UDP 123` `MQTT · 1883` | Addresses (with PXE boot and DHCPv6), local names with fault injection, verified time and an MQTT broker with TLS for a lab network. |
 | **Monitoring & testing** | `SNMP traps` `iperf3` | Receive SNMP v1, v2c and v3 traps with MIB import, severity rules and alerts, and be the far end for throughput tests from other PCs and devices. |
 
-Every server has a structured, filterable live log viewer — not a text file.
+Every server has a structured, filterable live log viewer — not a text file. The SFTP, FTP, TFTP,
+SYSLOG and TACACS+ servers and the Terminal Server accept IPv6 clients as well as IPv4.
 
 <img alt="SFTP server view — live transfers, throughput and a searchable event log" src="screenshots/terminal-sftp-server.png">
 
@@ -183,6 +194,35 @@ first-hop redundancy) · operations (configuration changes, login failures).
 
 Nothing extra to install: no separate server, no agents on your devices, no cloud subscription. It
 runs inside YTS Terminal Manager on your own PC, and the AI analysis is optional.
+
+---
+
+## Files — edit, compare, view and run
+
+<img alt="File compare — a switch's configuration from its SSH terminal output side by side with the golden configuration file, showing a changed VLAN, a removed shutdown line, added logging hosts and a different NTP server" src="screenshots/terminal-file-compare.png">
+
+A Files menu opens files in editor tabs that use the editor of Visual Studio Code. It works the same
+way for a file on this PC and for a file on an SSH, SFTP, SCP or FTP connection — so the config
+you're fixing, the log you're watching and the script you're testing sit next to the sessions they
+belong to.
+
+* **Edit where it lives** — more than 30 languages coloured, plus network device configurations.
+  Double-click a file on a connection, edit it and save it straight back.
+* **Saving you can trust** — the earlier version is kept before every save, and nothing is written if
+  the file changed since you opened it. Encoding, line endings and permissions are kept. Save with
+  sudo when the file is protected.
+* **Compare anything** — a file against its saved or an earlier version, another file, the clipboard
+  or a terminal's output. Compare two device configurations section by section, ignoring timestamps
+  and other noise.
+* **Run it with F5** — Python, JavaScript, TypeScript, Java, C#, C, C++, PHP, Go, PowerShell, batch
+  and shell scripts, with the programs already installed. A file from a server can run on that server.
+* **Logs that follow** — a viewer for logs of any size that follows a local file or a remote log as
+  it grows. Files that change on the server or on disk reload, and unsaved edits are never thrown away.
+* **View any file** — pictures, a hex viewer with find and go-to-offset, Markdown shown rendered.
+  One search window covers terminals and files, with replace in files.
+* **Straight to the device** — send a file or a selection to a terminal line by line; sending stops
+  at the first line the device rejects. Open a terminal's output in the editor.
+* **From File Explorer** — right-click a file and choose Open, Edit or "Open terminal here".
 
 ---
 
@@ -238,6 +278,8 @@ even automate an embedded web page — scripted once, then run against one devic
 * **A real editor** — multiple script tabs, syntax highlighting, a snippet library and a formatter.
 * **Terminals *and* web** — the same API navigates an embedded web tab, fills fields, clicks and runs
   JavaScript, for the device UIs that never got a CLI.
+* **Run any file with F5** — Python, PowerShell, shell scripts and more run with the programs already
+  installed on this PC, or on the server the file came from. Code runs only when you press Run.
 * **Fires on connect** — attach a script to a favourite and it runs the moment the session opens.
 
 ---
@@ -248,7 +290,17 @@ even automate an embedded web page — scripted once, then run against one devic
 <summary><b>Remote access clients</b></summary>
 
 SSH (up to 4 jump hosts, OpenSSH certificates, SSH agent) · Telnet · Serial (RS-232 / RS-485) · SCP ·
-SFTP · FTP · RDP integration · embedded web tabs · AWS CLI
+SFTP · FTP · RDP integration · embedded web tabs · AWS CLI · Linux Shell (Linux edition)
+</details>
+
+<details>
+<summary><b>Files</b></summary>
+
+File editor for local and remote files (SSH, SFTP, SCP, FTP) · 30+ languages and device configurations ·
+earlier version kept on every save · save with sudo · compare with an earlier version, another file,
+the clipboard or terminal output · configs compared section by section · run a file with F5 · log
+viewer that follows a growing file · hex and picture viewers · watch for changes · send a file to a
+terminal line by line · search and replace across tabs · File Explorer right-click menu
 </details>
 
 <details>
@@ -256,7 +308,7 @@ SFTP · FTP · RDP integration · embedded web tabs · AWS CLI
 
 SFTP server · FTP server · TFTP server · TACACS+ server · SYSLOG server · DHCP server (PXE, DHCPv6) ·
 DNS server · NTP server · MQTT broker · SNMP trap receiver · iperf3 server · Terminal Server
-(serial-over-IP)
+(serial-over-IP) · IPv6 clients on the SFTP, FTP, TFTP, SYSLOG, TACACS+ and Terminal Server
 </details>
 
 <details>
@@ -269,9 +321,10 @@ on request
 </details>
 
 <details>
-<summary><b>Windows integration</b></summary>
+<summary><b>Windows & Linux integration</b></summary>
 
-PowerShell integration · Windows CMD integration · full ConPTY terminals
+PowerShell integration · Windows CMD integration · full ConPTY terminals · Linux edition (Beta) with
+your own bash, zsh or fish · FreeRDP for remote desktops on Linux
 </details>
 
 <details>
@@ -300,7 +353,8 @@ high-performance rendering engine · X11 forwarding support
 <details>
 <summary><b>Security</b></summary>
 
-SSH host-key pinning on first use (TOFU) · credentials encrypted at rest with Windows DPAPI ·
+SSH host-key pinning on first use (TOFU) · credentials encrypted at rest with Windows DPAPI (on
+Linux, the desktop keyring) ·
 AI risk-gate confirmation before any mutating command · no bundled software
 </details>
 
@@ -315,6 +369,9 @@ AI risk-gate confirmation before any mutating command · no bundled software
 | Multi-screen — tear a tab into its own window | ✅ | No tabs | — | — | ✅ | — | — |
 | SSH / Telnet / Serial | ✅ | ✅ | SFTP only | ✅ | ✅ | ✅ | ✅ |
 | SFTP / FTP / SCP client | ✅ | — | ✅ | ✅ | SFTP (FTP in SecureFX) | SFTP only | SFTP, Zmodem |
+| Edit remote files and save them back — built-in editor | ✅ | — | ✅ | ✅ | — | Another app only | Another app only |
+| Compare files — earlier version, another file or terminal output | ✅ | — | External diff tool | Two-file diff only | — | — | — |
+| Run a file (F5) — locally or on the server | ✅ | — | — | — | Its own scripts only | — | — |
 | Built-in AI assistant (cloud + local) | ✅ | — | — | — | — | AI autocomplete only | Plugins only |
 | Network Intelligence — alarms, incidents, likely root cause | ✅ | — | — | — | — | — | — |
 | Command broadcast to device groups | ✅ | — | — | Multi-exec only | ✅ | ✅ | Plugin only |
@@ -324,7 +381,7 @@ AI risk-gate confirmation before any mutating command · no bundled software
 | Port scanner, SNMP walk, subnet calc | ✅ | — | — | ✅ | — | — | — |
 
 <sub>Comparison based on publicly documented built-in features of each product's free edition
-(SecureCRT: paid licence), November 2026. All product names are trademarks of their respective
+(SecureCRT: paid licence), November–December 2026. All product names are trademarks of their respective
 owners.</sub>
 
 ---
@@ -333,22 +390,23 @@ owners.</sub>
 
 <div align="center">
 
-### [⬇ Get YTS Terminal Manager — v2.10](https://github.com/YTS-HUB/yts-terminal-manager/releases/latest)
+### [⬇ Get YTS Terminal Manager — v2.11](https://github.com/YTS-HUB/yts-terminal-manager/releases/latest)
 
 **[Latest release on GitHub](https://github.com/YTS-HUB/yts-terminal-manager/releases/latest)** ·
 **[yts-hub.com/terminal-manager](https://yts-hub.com/terminal-manager/)**
 
-Both offer the same installer. Each GitHub release lists its SHA-256; release notes and changelog
-are on the product page.
+Both offer the same Windows installer. Each GitHub release lists its SHA-256; release notes and
+changelog are on the product page, along with the Linux edition (Beta) and the Microsoft Store listing.
 
 </div>
 
 | | |
 |---|---|
 | **OS** | Windows 10 / 11 (64-bit) |
+| **Linux (Beta)** | x86-64, Wayland or X11; Red Hat 8+ or Ubuntu 20.04+; installs per user, no root |
 | **RAM** | 4 GB minimum, 8 GB recommended |
 | **Disk space** | ~650 MB |
-| **Install** | Standard installer — no additional runtimes |
+| **Install** | Windows installer, or a Linux .tar.gz for your own user — no additional runtimes |
 | **Licence** | Currently free for personal and commercial use |
 
 ---
@@ -361,6 +419,15 @@ are on the product page.
 It covers everything PuTTY does (SSH, Telnet, Serial) and adds tabbed multi-session views,
 SFTP/FTP/SCP transfers, RDP, an AI assistant, Python automation, command broadcast and an embedded
 server stack — features that would otherwise need PuTTY + WinSCP + several more tools.
+</details>
+
+<details>
+<summary><b>Does it run on Linux?</b></summary>
+
+Yes, as a Beta. The Linux edition runs on x86-64 Linux with Wayland or X11 (Red Hat 8 or later,
+Ubuntu 20.04 or later). It installs for your user account from a .tar.gz, without root, and includes
+a Linux Shell connection and every server and tool. RDP uses FreeRDP and the throughput test uses
+your distribution's iperf3. Download it from [yts-hub.com](https://yts-hub.com/terminal-manager/).
 </details>
 
 <details>
@@ -390,7 +457,8 @@ per-port authentication — a software console server, built in.
 <details>
 <summary><b>Is my data safe?</b></summary>
 
-Favourites and credentials are encrypted at rest with a per-install key sealed by Windows DPAPI.
+Favourites and credentials are encrypted at rest with a per-install key sealed by Windows DPAPI or,
+on Linux, kept in your desktop keyring (GNOME Keyring / KWallet) or an owner-only file.
 SSH host keys are pinned on first use (TOFU) to detect man-in-the-middle attacks, and the AI
 risk-gate asks before any risky command runs.
 </details>
@@ -399,7 +467,7 @@ risk-gate asks before any risky command runs.
 <summary><b>Is the source code here?</b></summary>
 
 No — this repository is the public home for documentation, screenshots and issue reports.
-YTS Terminal Manager itself is a closed-source Windows application distributed from
+YTS Terminal Manager itself is a closed-source application distributed from
 [yts-hub.com](https://yts-hub.com/terminal-manager/). The source of the open-source libraries it
 ships (Qt, PySide6, Cygwin) is published in the
 [third-party source release](https://github.com/YTS-HUB/yts-terminal-manager/releases/tag/third-party-source-2.10).
