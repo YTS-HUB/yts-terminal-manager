@@ -16,7 +16,7 @@ Replaces PuTTY, WinSCP — and half your toolbox.
 [![Download](https://img.shields.io/badge/Download-yts--hub.com-6E5DF6?style=for-the-badge&logo=windowsterminal&logoColor=white)](https://yts-hub.com/terminal-manager/)
 [![Website](https://img.shields.io/badge/Website-yts--hub.com-40D9EE?style=for-the-badge&logoColor=white)](https://yts-hub.com/)
 
-![Version](https://img.shields.io/badge/version-2.11-6E5DF6?style=flat-square)
+![Version](https://img.shields.io/badge/version-2.12-6E5DF6?style=flat-square)
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20%2864--bit%29-0FB89B?style=flat-square)
 ![Linux](https://img.shields.io/badge/Linux-Beta%20%C2%B7%20x86--64-0FB89B?style=flat-square)
 ![Install](https://img.shields.io/badge/install-no%20extra%20runtimes-F7AB00?style=flat-square)
@@ -43,21 +43,23 @@ and they all powered with AI capabilities.
 > or from the product page, which also has release notes and system requirements:
 > **https://yts-hub.com/terminal-manager/**
 
-### New in 2.11
+### New in 2.12
 
-* **File editor** — open files on this PC or on SSH, SFTP, SCP and FTP connections in editor tabs
-  (the editor of Visual Studio Code), edit them and save them straight back. The earlier version is
-  kept on every save.
-* **Compare** — a file against its saved or an earlier version, another file, the clipboard or a
-  terminal's output; device configurations section by section.
-* **Run a file (F5)** — Python, PowerShell, shell scripts and more, with the programs already
-  installed, or on the server the file came from.
-* **The AI assistant works with your files** — ask about "this file"; it changes it only after you
-  approve the difference.
-* **Linux edition (Beta)** — x86-64 Linux with Wayland or X11, installs per user without root.
-* **IPv6 on more servers** — SFTP, FTP, TFTP, Syslog, TACACS+ and the Terminal Server.
+* **Web pages and Remote Desktop through SSH** — reach a device's web page or a Windows computer
+  that only an SSH server can reach. No port numbers to choose; the tunnel opens and closes with the
+  connection, and never falls back to a direct connection.
+* **SSH port forwarding** — save local forwarding (`ssh -L`) and a SOCKS5 proxy (`ssh -D`) with an
+  SSH connection, or open them for one session. A new **Tunnels** window shows each tunnel and its
+  traffic.
+* **Saved sign-in on web login pages** — the username and password saved with a Web connection are
+  filled into the site's own login page. You press the login button.
+* **Large AI plugins** — up to 20,000 files and 4 GB unpacked, so a plugin can bring its own
+  program and knowledge base.
+* **A terminal core written in Rust** — built for heavy output, with up to 1,000,000 lines of
+  history per session. VT100, VT220 and xterm emulation, checked against `vttest`; 226 of 256 checks
+  passed on the terminfo.dev test suite.
 
-Full changelog: **[yts-hub.com release notes](https://yts-hub.com/release-notes.html#v2-11)**
+Full changelog: **[yts-hub.com release notes](https://yts-hub.com/release-notes.html#v2-12)**
 
 ---
 
@@ -391,7 +393,7 @@ owners.</sub>
 
 <div align="center">
 
-### [⬇ Get YTS Terminal Manager — v2.11](https://github.com/YTS-HUB/yts-terminal-manager/releases/latest)
+### [⬇ Get YTS Terminal Manager — v2.12](https://github.com/YTS-HUB/yts-terminal-manager/releases/latest)
 
 **[Latest release on GitHub](https://github.com/YTS-HUB/yts-terminal-manager/releases/latest)** ·
 **[yts-hub.com/terminal-manager](https://yts-hub.com/terminal-manager/)**
