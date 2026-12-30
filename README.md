@@ -482,7 +482,7 @@ ships (Qt, PySide6, Cygwin) is published in the
 
 | | |
 |---|---|
-| 📡 **[Ethernet Traffic Generator](https://yts-hub.com/packet-generator/)** | Multi-port, multi-stream Ethernet traffic generator and network tester for Windows — loss, latency and jitter per stream. |
+| 📡 **[Ethernet Traffic Generator](https://yts-hub.com/packet-generator/)** | Multi-port, multi-stream Ethernet traffic generator and network tester for Windows and Linux — loss, latency and jitter per stream. |
 | 🔌 **[Serial Traffic Generator](https://yts-hub.com/serial-generator/)** | Stress-test RS-232/RS-485 links with patterns, error injection and a visual comparator. |
 
 ---
@@ -491,7 +491,7 @@ ships (Qt, PySide6, Cygwin) is published in the
 
 **[yts-hub.com](https://yts-hub.com/)** · *Master the Network*
 
-Free professional network tools for Windows. Built by an engineer, for engineers.
+Professional network tools. Built by an engineer, for engineers.
 
 Questions or bugs? [Open an issue](../../issues) or use the
 [contact page](https://yts-hub.com/contact/).
