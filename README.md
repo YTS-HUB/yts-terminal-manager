@@ -401,6 +401,12 @@ owners.</sub>
 Both offer the same Windows installer. Each GitHub release lists its SHA-256; release notes and
 changelog are on the product page, along with the Linux edition (Beta) and the Microsoft Store listing.
 
+The Microsoft Store edition also installs from the command line:
+
+```powershell
+winget install --id 9NSHQC3KSRP2 --source msstore
+```
+
 </div>
 
 | | |
